@@ -62,3 +62,4 @@ Adopt the habit of setting up Shimmerverb on an aux return with the mix at 100 p
 Eventide Shimmerverb is a trademark of Eventide Audio. This page is an independent write up and is not affiliated with or endorsed by the vendor. Plugin behaviour and available controls may differ between versions.
 
 <!-- m:1569be92f9 -->
+
